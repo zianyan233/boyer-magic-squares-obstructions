@@ -1,5 +1,7 @@
 # Algebraic, Elliptic, and Lean 4 Obstructions for Five Boyer Magic-Square Enigmas
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25120755.svg)](https://doi.org/10.5281/zenodo.25120755)
+
 **Author:** Yuanhongde Wang (ORCID: [0009-0002-0915-1481](https://orcid.org/0009-0002-0915-1481))
 
 This repository collects machine-checked Lean 4 obstruction proofs and computational lower bounds for five open Diophantine magic-square enigmas from Christian Boyer's *Multimagie* collection. All five general existence problems remain **open**; the theorems formalized here rule out structured subfamilies and establish verified height/spread cutoffs.
